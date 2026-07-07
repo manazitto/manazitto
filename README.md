@@ -52,16 +52,32 @@ class ManaSoares:
 
 ## 🚀 Projetos em destaque
 
-<div align="center">
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/manazitto/desafio-tecnico-consultor-agents-ia">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=manazitto&repo=desafio-tecnico-consultor-agents-ia&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/manazitto/flux-ghibli-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=manazitto&repo=flux-ghibli-api&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+### 🏦 [Banco Ágil](https://github.com/manazitto/desafio-tecnico-consultor-agents-ia)
 
-</div>
+Sistema **multi-agente** de atendimento bancário — LangGraph StateGraph, guardrails contra injection e handoffs invisíveis entre agentes especializados.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [Flux Ghibli API](https://github.com/manazitto/flux-ghibli-api)
+
+API de **geração de imagens** com modelos de difusão — GenAI aplicada com endpoints prontos para integração.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![GenAI](https://img.shields.io/badge/GenAI-7C6FE8?style=flat-square&logo=stability-ai&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -69,8 +85,12 @@ class ManaSoares:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=manazitto&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manazitto&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manazitto&theme=tokyonight" width="95%" />
+
+<br/><br/>
+
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manazitto&theme=tokyonight" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=manazitto&theme=tokyonight" />
 
 <br/><br/>
 
